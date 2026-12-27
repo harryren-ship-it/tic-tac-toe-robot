@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "mode": "hardware",
+  "operator": "",
+  "updated": "2026-12-26T10:42:37",
+  "limits": [
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null
+    ]
+  ],
+  "mag_pin": null,
+  "active_high": null,
+  "settle_ms": 400,
+  "grip_ms": 500,
+  "release_ms": 500,
+  "poses": {
+    "HOME": [
+      2400,
+      2130,
+      520,
+      945
+    ],
+    "SAFE": null,
+    "PICK_H": null,
+    "PICK_L": null,
+    "1_H": null,
+    "1_L": null,
+    "2_H": null,
+    "2_L": null,
+    "3_H": null,
+    "3_L": null,
+    "4_H": null,
+    "4_L": null,
+    "5_H": null,
+    "5_L": null,
+    "6_H": null,
+    "6_L": null,
+    "7_H": null,
+    "7_L": null,
+    "8_H": null,
+    "8_L": null,
+    "9_H": null,
+    "9_L": null
+  },
+  "verified": {},
+  "cell_drafts": {
+    "5_H": {
+      "us": [
+        1815,
+        2520,
+        670,
+        1235
+      ],
+      "time": "2026-12-26T10:40:29"
+    },
+    "8_H": {
+      "us": [
+        1945,
+        2520,
+        690,
+        1235
+      ],
+      "time": "2026-12-26T10:41:31"
+    },
+    "2_H": {
+      "us": [
+        1665,
+        2490,
+        680,
+        1235
+      ],
+      "time": "2026-12-26T10:42:37"
+    }
+  }
+}
