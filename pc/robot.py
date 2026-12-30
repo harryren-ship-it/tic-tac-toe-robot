@@ -10,7 +10,7 @@ from .motion import CONFIG, read_config
 from .vision import Result
 
 ARM = CONFIG/"arm.json"
-ACCEPTED = CONFIG/"backups"/"arm_20261226_151938_post_tune.json"
+ACCEPTED = CONFIG/"backups"/"arm_20261230_093916_pick.json"
 SPEED = 300
 GAME_FIRMWARE = "CAL4 9"
 WHITE_STABLE = 1.0

@@ -32,7 +32,7 @@ python -m venv .venv
 ## 实机和可选功能
 
 - [物料与图纸](hardware/README.md)列出实购规格和最终加工文件。固件是 [arm_controller.ino](firmware/arm_controller/arm_controller.ino)，使用 Arduino UNO R3 与 Wire。
-- [当前点位](config/arm.json)及[验收基准](config/backups/arm_20261226_151938_post_tune.json)必须同时保留。两者对应原台架。换装机械臂、移动底座或棋盘后，先重新示教和验证。上电前可靠支撑并核对 HOME，镜头无法检查手和 PICK。
+- [当前点位](config/arm.json)及[验收基准](config/backups/arm_20261230_093916_pick.json)必须同时保留。两者对应原台架。换装机械臂、移动底座或棋盘后，先重新示教和验证。上电前可靠支撑并核对 HOME，镜头无法检查手和 PICK。
 - [视觉参数示例](config/vision.example.json)供查看。新电脑请在视觉调试页选择自己的相机、核对四角并保存，生成本机 `config/vision.json`。
 - 本地博弈、单击选格和视觉回放不依赖云服务。文字对话需要个人 OpenCode Go 凭据，在助手的「密钥」中配置。请勿提交密钥。
 - 语音输入按[语音安装说明](models/README.md)单独安装 SenseVoice。模型权重、开发机 DLL 和个人凭据均不随包分发。朗读使用 Windows 中文语音。
