@@ -4,15 +4,15 @@
 >
 > 你落白棋，机械臂执黑应战。摄像头读盘，电脑算出下一手，机械臂吸起黑棋、落子、退回原位。只有摄像头确认九格都符合预期，这一手才算完成。
 
-[▶ 自主对弈 · 45 秒](https://raw.githubusercontent.com/harryren-ship-it/tic-tac-toe-robot/main/docs/videos/autonomous.mp4)　 [▶ 语音操控 · 70 秒](https://raw.githubusercontent.com/harryren-ship-it/tic-tac-toe-robot/main/docs/videos/voice.mp4)　 [运行指南](docs/运行指南.md)　 [硬件与图纸](hardware/README.md)　 [全部文档](docs/README.md)
+[▶ 自主对弈 · 45 秒](https://harryren-ship-it.github.io/tic-tac-toe-robot/#autonomous)　 [▶ 语音操控 · 70 秒](https://harryren-ship-it.github.io/tic-tac-toe-robot/#voice)　 [运行指南](docs/运行指南.md)　 [硬件与图纸](hardware/README.md)　 [全部文档](docs/README.md)
 
-[![语音操控实拍，左侧为机械臂在中心格落子，右侧为助手显示的目标格 5](docs/images/voice.jpg)](https://raw.githubusercontent.com/harryren-ship-it/tic-tac-toe-robot/main/docs/videos/voice.mp4)
+[![语音操控实拍，左侧为机械臂在中心格落子，右侧为助手显示的目标格 5](docs/images/voice.jpg)](https://harryren-ship-it.github.io/tic-tac-toe-robot/#voice)
 
 *点击画面查看语音演示。左侧是实机，右侧是同一时刻的上位机。*
 
 ## 实机演示
 
-[![自主对弈末局，左侧实物黑棋连成一线，右侧为相机原图与校正后的九宫格](docs/images/autonomous.jpg)](https://raw.githubusercontent.com/harryren-ship-it/tic-tac-toe-robot/main/docs/videos/autonomous.mp4)
+[![自主对弈末局，左侧实物黑棋连成一线，右侧为相机原图与校正后的九宫格](docs/images/autonomous.jpg)](https://harryren-ship-it.github.io/tic-tac-toe-robot/#autonomous)
 
 **自主对弈**　黑棋从中心 5 开局，占据 1、3 两角，最后补上 2，横向三连。实物上的连线在画面下方，校正图中对应最上面一行。可对照[同一走法的逐手记录](docs/项目交接.md)和[原始日志](docs/历史/整机对弈示例.jsonl)。
 

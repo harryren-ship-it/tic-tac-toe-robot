@@ -1,6 +1,6 @@
 # 三子棋机器人 · 文档导航
 
-[项目首页](../README.md)　[自主对弈视频](videos/autonomous.mp4?raw=1)　[语音操控视频](videos/voice.mp4?raw=1)
+[项目首页](../README.md)　[自主对弈视频](https://harryren-ship-it.github.io/tic-tac-toe-robot/#autonomous)　[语音操控视频](https://harryren-ship-it.github.io/tic-tac-toe-robot/#voice)
 
 ## 从哪里开始
 
