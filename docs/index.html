@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实机演示 · 视觉三子棋机械臂</title>
+<meta name="description" content="复刻 2024 年电赛 E 题《三子棋游戏装置》。同步查看机械臂、视觉校正结果和中文语音助手。">
+<style>
+* { box-sizing:border-box }
+:root { color-scheme:dark; --text:#edf6f3; --dim:#aac3bf; --green:#84ead3; --line:#304844 }
+body { margin:0; font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif; color:var(--text); background:#0c191a }
+main,header,footer { width:min(92%,1240px); margin:auto }
+a { color:var(--green); text-underline-offset:.28em }
+header,footer,.row,nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 24px }
+header,footer { padding:20px 0; color:var(--dim); font-size:14px }
+header { border-bottom:1px solid var(--line) }
+b { display:inline-flex;align-items:center;gap:10px; color:var(--text) }
+h1 { font-size:clamp(30px,4vw,48px); line-height:1.3; margin:.25em 0 }
+h2 { font-size:clamp(20px,2.6vw,26px); margin:0 }
+p { color:var(--dim); margin:.5em 0 }
+.intro { padding:clamp(26px,4vw,52px) 0 22px }
+.intro small,.num { color:var(--green); font:600 14px/1.5 ui-monospace,monospace; letter-spacing:.07em }
+.num { margin-right:12px }
+section { border-top:1px solid var(--line); padding:26px 0 40px; scroll-margin-top:12px }
+section a { font-size:14px }
+video { width:100%; display:block; margin-top:16px; background:black; border:1px solid var(--line); border-radius:10px }
+footer { border-top:1px solid var(--line) }
+nav { gap:16px }
+@media(max-width:650px){header,footer {font-size:13px} p {font-size:15px} section {padding:20px 0 28px} }
+</style>
+</head>
+<body>
+<header>
+<b><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="#84ead3"><rect width="30" height="30" rx="7" fill="#154847"/><path d="M3 11H27M3 19H27M11 3V27M19 3V27" stroke="#63918c"/><circle cx="7" cy="7" r="3"/><circle cx="15" cy="15" r="3"/><circle cx="23" cy="23" r="3"/><circle cx="7" cy="15" r="3" fill="#fff"/><circle cx="23" cy="7" r="3" fill="#fff"/></svg>三子棋机器人</b>
+<nav aria-label="页面导航"><a href="#autonomous">自主对弈</a><a href="#voice">语音操控</a><a href="https://github.com/harryren-ship-it/tic-tac-toe-robot">GitHub 源码 ↗</a></nav>
+</header>
+<main>
+<div class="intro">
+<small>2024 年电赛 E 题复刻 · 运动控制与机器人</small>
+<h1>看机械臂下完一局三子棋</h1>
+<p>左侧是实物棋盘，右侧是电脑上位机。两路画面同步播放，建议横屏或全屏观看。</p>
+</div>
+<section id="autonomous">
+<div class="row"><h2><span class="num">01</span>自主对弈</h2><a href="videos/autonomous.mp4" download="自主对弈.mp4">下载 MP4 · 00:45</a></div>
+<p>黑棋先占中心 5，再落两角 1 和 3，最后补上 2。观察机械臂回到原位后，右侧九宫格如何确认这条连线。</p>
+<video aria-label="自主对弈实机演示" controls playsinline preload="none" poster="images/autonomous.jpg" width="2296" height="710" style="height:auto;aspect-ratio:2296/710" src="videos/autonomous.mp4"></video>
+</section>
+<section id="voice">
+<div class="row"><h2><span class="num">02</span>语音操控</h2><a href="videos/voice.mp4" download="语音操控.mp4">下载 MP4 · 01:10</a></div>
+<p>说出目标格号，助手用金框标记提议。人工确认后，机械臂依次完成取棋、落子和回位。黑 5、白 6 之后，第二枚黑棋落到 3 号格。</p>
+<video aria-label="语音操控实机演示" controls playsinline preload="none" poster="images/voice.jpg" width="2296" height="722" style="height:auto;aspect-ratio:2296/722" src="videos/voice.mp4"></video>
+</section>
+</main>
+<footer><span>浙江大学 ·《运动控制与机器人》课程项目</span><a href="https://github.com/harryren-ship-it/tic-tac-toe-robot/tree/main/docs">查看项目文档 ↗</a></footer>
+<script>
+const players = document.querySelectorAll('video')
+for (const player of players) player.addEventListener('play', () => {
+  for (const other of players) if (player !== other) other.pause()
+})
+</script>
+</body>
+</html>
