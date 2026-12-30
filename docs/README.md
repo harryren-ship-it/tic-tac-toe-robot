@@ -14,7 +14,7 @@
 
 ## 维护说明
 
-- 整机使用 [CAL4 9](../firmware/arm_controller/arm_controller.ino)。[当前点位](../config/arm.json)与[教室复调基准](../config/backups/arm_20261230_093916_pick.json)成对使用。原台架数据仅供复现参考。
-- [实拍样本](../experiments/vision/)随自动化测试分发。[图片](images/)与[演示视频](videos/)独立存放，方便查找。
-- [历史看板](../验收看板.md)与[早期交付包](https://github.com/harryren-ship-it/tic-tac-toe-robot/releases/tag/v1.0.0-team)保留当时的调试过程与版本。操作以当前整机及助手指南为准。
+- 整机使用 [CAL4 9](../firmware/arm_controller/arm_controller.ino)。[当前点位](../config/arm.json)与[教室复调基准](../config/backups/arm_20261230_093916_pick.json)要一起保留。这套数据是在原台架上测的，换设备后需要重新标定。
+- [实拍样本](../experiments/vision/)可直接用于离线测试。[图片](images/)与[演示视频](videos/)独立存放，方便查找。
+- [历史看板](../验收看板.md)与[早期交付包](https://github.com/harryren-ship-it/tic-tac-toe-robot/releases/tag/v1.0.0-team)记录了调试过程和当时使用的版本。现在操作设备，请看上面的整机和助手指南。
 - [赛题存档和参考仓库](参考资料.md)提供设计背景。
