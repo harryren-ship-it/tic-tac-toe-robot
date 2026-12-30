@@ -10,6 +10,11 @@
 
 *点击图片播放。*
 
+## Team / Authors
+
+- [@harryren-ship-it](https://github.com/harryren-ship-it) - 项目发起人 · 仓库维护与文档整理
+- [@g3393959981-collab](https://github.com/g3393959981-collab) - 团队成员 · 参与项目开发与实机调试
+
 ## 实机演示
 
 [![自主对弈末局，左侧实物黑棋连成一线，右侧为相机原图与校正后的九宫格](docs/images/autonomous.jpg)](https://harryren-ship-it.github.io/tic-tac-toe-robot/#autonomous)
